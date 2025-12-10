@@ -17,7 +17,7 @@ Este modelo es claramente una sobresimplificación para la mayoría de los casos
 
 ***
 
-El mecanismo de sitio inducido, más conocido como modelo de “ajuste inducido” (induced fit), es el modelo moderno y más aceptado para explicar cómo funcionan las enzimas y, en general, los catalizadores biológicos. Fue propuesto por Daniel E. Koshland en 1958 como una mejora del modelo llave–cerradura.
+El mecanismo de sitio inducido, más conocido como modelo de “ajuste inducido” (induced fit), es el modelo moderno y más aceptado para explicar cómo funcionan las enzimas y, en general, los catalizadores biológicos. Fue propuesto por Daniel E. Koshland en 1958 como una mejora del modelo llave–cerradura. [2]
 
 A diferencia del modelo llave–cerradura —que considera a la enzima como una estructura rígida—, el ajuste inducido reconoce que las enzimas son dinámicas, flexibles y capaces de cambiar de forma cuando interactúan con el sustrato.
 
