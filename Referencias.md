@@ -1,0 +1,1 @@
+[1] Atkins, P. & de Paula, J. Physical Chemistry. Oxford University Press.
