@@ -20,7 +20,7 @@ Al final, la reacción global es la original, y $C$ es producido nuevamente.
 
 Existen muchos ejemplos de catálisis en la industria y la naturaleza. Por ejemplo, en el procesado de las grasas vegetales, se utiliza níquel o platino para catalizar la hidrogenación de aceites vegetales, con el objetivo de convertir las grasas no saturadas en grasas saturadas, lo que permite controlar el punto de fusión y la textura del aceite para producir, por ejemplo, margarina esparcible.
 
-Un ejemplo de catálisis en la naturaleza son las enzimas, las cuales son fundamentales para todos los procesos biológicos relevantes en el funcionamiento de la vida.
+Un ejemplo de catálisis en la naturaleza son las enzimas, las cuales son fundamentales para todos los procesos biológicos relevantes en el funcionamiento de la vida. [1]
 
 
 
